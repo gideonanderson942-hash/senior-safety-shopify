@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "main": {
+      "type": "faceseek-widget",
+      "settings": {
+        "heading": "A simple check before you send money",
+        "widget": "face"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
